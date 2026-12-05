@@ -98,39 +98,41 @@ def text(s, x, y, px, color):
 def width(s, px):
     return sum(4 * px if ch == " " else 6 * px for ch in s) - px
 
-parts = [rect(0, 0, 1000, 250, "#2e2a6e"), rect(4, 4, 992, 242, "#0f1230")]
-
-# left card: counters
-parts.append(text("STATS", 28, 22, 5, "#7df9ff"))
-rows = [("PUBLIC REPOS", len(repos)), ("STARS EARNED", stars), ("FOLLOWERS", user["followers"]), ("LANGUAGES", len(langs))]
-for i, (label, val) in enumerate(rows):
-    y = 80 + i * 40
-    parts.append(text(label, 28, y, 4, "#9be7ff"))
-    v = str(val)
-    parts.append(text(v, 440 - width(v, 4), y, 4, "#ffd166"))
-    for x in range(28, 440, 12):
-        parts.append(rect(x, y + 32, 6, 2, "#2e2a6e"))
-
-# divider
-for y in range(20, 232, 10):
-    parts.append(rect(478, y, 4, 5, "#2e2a6e"))
-
-# right card: language bars
-parts.append(text("TOP LANGUAGES", 520, 22, 5, "#7df9ff"))
-SEG, ON = 12, ["#7df9ff", "#7df9ff", "#6bd6ff", "#a78bfa", "#a78bfa", "#d36bff", "#d36bff", "#d36bff", "#ff9f43", "#ff9f43", "#ffd166", "#ffd166"]
-for i, (name, size) in enumerate(top):
-    y = 78 + i * 31
-    pct = size * 100 / total
-    parts.append(text(name[:11], 520, y, 3, "#e2e8f0"))
-    filled = max(1, round(size / top[0][1] * SEG))
-    for s in range(SEG):
-        parts.append(rect(724 + s * 17, y - 1, 14, 18, ON[s] if s < filled else "#1d1b4d"))
-    parts.append(text(f"{round(pct)}%", 936, y, 3, "#ffd166"))
-
-svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" '
-       'shape-rendering="crispEdges" role="img" aria-label="GitHub stats and top languages"><title>GitHub stats and top languages</title>'
-       + "".join(parts) + "</svg>\n")
+THEMES = {
+    "dark": dict(outer="#2e2a6e", inner="#0f1230", title="#7df9ff", label="#9be7ff", value="#ffd166", rule="#2e2a6e",
+                 name="#e2e8f0", empty="#1d1b4d", pct="#ffd166",
+                 on=["#7df9ff", "#7df9ff", "#6bd6ff", "#a78bfa", "#a78bfa", "#d36bff", "#d36bff", "#d36bff", "#ff9f43", "#ff9f43", "#ffd166", "#ffd166"]),
+    "light": dict(outer="#c4b5fd", inner="#f5f3ff", title="#4f46e5", label="#4338ca", value="#b45309", rule="#ddd6fe",
+                  name="#1e1b4b", empty="#e4defc", pct="#b45309",
+                  on=["#2563eb", "#2563eb", "#3b82f6", "#6366f1", "#6366f1", "#8b5cf6", "#8b5cf6", "#a855f7", "#d946ef", "#d946ef", "#f59e0b", "#f59e0b"]),
+}
+SEG = 12
 os.makedirs(OUT, exist_ok=True)
-with open(os.path.join(OUT, "stats.svg"), "w", encoding="utf-8") as f:
-    f.write(svg)
+for theme, T in THEMES.items():
+    parts = [rect(0, 0, 1000, 250, T["outer"]), rect(4, 4, 992, 242, T["inner"])]
+    parts.append(text("STATS", 28, 22, 5, T["title"]))
+    rows = [("PUBLIC REPOS", len(repos)), ("STARS EARNED", stars), ("FOLLOWERS", user["followers"]), ("LANGUAGES", len(langs))]
+    for i, (label, val) in enumerate(rows):
+        y = 80 + i * 40
+        parts.append(text(label, 28, y, 4, T["label"]))
+        v = str(val)
+        parts.append(text(v, 440 - width(v, 4), y, 4, T["value"]))
+        for x in range(28, 440, 12):
+            parts.append(rect(x, y + 32, 6, 2, T["rule"]))
+    for y in range(20, 232, 10):
+        parts.append(rect(478, y, 4, 5, T["rule"]))
+    parts.append(text("TOP LANGUAGES", 520, 22, 5, T["title"]))
+    for i, (name, size) in enumerate(top):
+        y = 78 + i * 31
+        pct = size * 100 / total
+        parts.append(text(name[:11], 520, y, 3, T["name"]))
+        filled = max(1, round(size / top[0][1] * SEG))
+        for s_ in range(SEG):
+            parts.append(rect(724 + s_ * 17, y - 1, 14, 18, T["on"][s_] if s_ < filled else T["empty"]))
+        parts.append(text(f"{round(pct)}%", 936, y, 3, T["pct"]))
+    svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" '
+           'shape-rendering="crispEdges" role="img" aria-label="GitHub stats and top languages"><title>GitHub stats and top languages</title>'
+           + "".join(parts) + "</svg>" + chr(10))
+    with open(os.path.join(OUT, f"stats-{theme}.svg"), "w", encoding="utf-8") as f:
+        f.write(svg)
 print("repos", len(repos), "stars", stars, "followers", user["followers"], "top", [(n, round(s * 100 / total)) for n, s in top])

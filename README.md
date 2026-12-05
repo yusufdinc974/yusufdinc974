@@ -1,9 +1,15 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Pixel art banner: Yusuf Dinç, computer engineer" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Pixel art banner: Yusuf Dinç, computer engineer"/>
+</picture>
 
 <a href="https://yusufdinc.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=40&lines=Welcome%2C+traveler.;Computer+engineering+student.;Collector+of+languages.;Builder+of+small+cozy+games+and+apps.">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=900&height=40&lines=Welcome%2C+traveler.;Computer+engineering+student.;Collector+of+languages.;Builder+of+small+cozy+games+and+apps." alt="Welcome, traveler. Computer engineering student. Collector of languages. Builder of small cozy games and apps." />
+</picture>
 </a>
 
 <br/>
@@ -16,7 +22,10 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<img src="assets/h-character.svg" width="100%" alt="Character sheet"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-character-dark.svg">
+  <img src="assets/h-character-light.svg" width="100%" alt="Character sheet"/>
+</picture>
 
 ```text
 +----------------------------------------------------------+
@@ -35,7 +44,10 @@
 +----------------------------------------------------------+
 ```
 
-<img src="assets/h-achievements.svg" width="100%" alt="Achievements"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-achievements-dark.svg">
+  <img src="assets/h-achievements-light.svg" width="100%" alt="Achievements"/>
+</picture>
 
 | Achievement | Unlocked by |
 |:--|:--|
@@ -44,7 +56,10 @@
 | **Hot coffee** | My GitHub name, ホットコーヒー, is Japanese for "hot coffee" (and my coffee handle is `sicakahve`, the Turkish version) |
 | **Motto** | *"Levántate y camina hacia adelante, tienes las piernas para hacerlo."* Get up and walk forward, you have the legs for it. |
 
-<img src="assets/h-inventory.svg" width="100%" alt="Inventory"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-inventory-dark.svg">
+  <img src="assets/h-inventory-light.svg" width="100%" alt="Inventory"/>
+</picture>
 
 <div align="center">
 
@@ -59,7 +74,10 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<img src="assets/h-main.svg" width="100%" alt="Main quests: study and work"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-main-dark.svg">
+  <img src="assets/h-main-light.svg" width="100%" alt="Main quests: study and work"/>
+</picture>
 
 The story so far: school and work.
 
@@ -70,7 +88,10 @@ The story so far: school and work.
 | **[Game Master Agent](https://github.com/yusufdinc974/-frp-game-master-agent)**<br/>*internship quest at Teknosa* | A Dungeon Master agent that narrates the story but can never fake a dice roll: rolls, HP and inventory live in tools, not in the model's imagination. | `CLEARED` |
 | **[Sentiment Analysis](https://github.com/yusufdinc974/Sentiment-Analysis-CSE476)**<br/>*course quest* | A sentiment analysis service with a DistilBERT model, FastAPI backend, React front end and Docker. | `CLEARED` |
 
-<img src="assets/h-side.svg" width="100%" alt="Side quests: things I build for fun"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-side-dark.svg">
+  <img src="assets/h-side-light.svg" width="100%" alt="Side quests: things I build for fun"/>
+</picture>
 
 The quests I take on because I want to.
 
@@ -113,15 +134,24 @@ A multiplayer browser game built for a game jam, with a client, a game server an
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<img src="assets/h-stats.svg" width="100%" alt="Player stats"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-stats-dark.svg">
+  <img src="assets/h-stats-light.svg" width="100%" alt="Player stats"/>
+</picture>
 
 <div align="center">
 
-<img src="assets/stats.svg" width="100%" alt="GitHub stats: public repos, stars, followers and top languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="100%" alt="GitHub stats: public repos, stars, followers and top languages"/>
+</picture>
 
 </div>
 
-<img src="assets/h-save.svg" width="100%" alt="Save point: contact"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-save-dark.svg">
+  <img src="assets/h-save-light.svg" width="100%" alt="Save point: contact"/>
+</picture>
 
 <div align="center">
 
@@ -133,6 +163,9 @@ Want to team up, talk languages, or trade a good coffee recommendation? Send wor
 
 <br/>
 
-<img src="assets/footer.svg" width="100%" alt="Thanks for playing. Insert coin to continue."/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="Thanks for playing. Insert coin to continue."/>
+</picture>
 
 </div>

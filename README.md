@@ -51,7 +51,7 @@
 | Slot | Items |
 |:--|:--|
 | **Weapons** | ![Python](https://skillicons.dev/icons?i=py) ![C](https://skillicons.dev/icons?i=c) ![C++](https://skillicons.dev/icons?i=cpp) ![Java](https://skillicons.dev/icons?i=java) ![TypeScript](https://skillicons.dev/icons?i=ts) ![JavaScript](https://skillicons.dev/icons?i=js) |
-| **Spellbook** | ![PyTorch](https://skillicons.dev/icons?i=pytorch) ![FastAPI](https://skillicons.dev/icons?i=fastapi) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) |
+| **Spellbook** | ![PyTorch](https://skillicons.dev/icons?i=pytorch) ![FastAPI](https://skillicons.dev/icons?i=fastapi) ![LangChain](assets/icon-langchain.svg) ![LangGraph](assets/icon-langgraph.svg) |
 | **Armor** | ![React](https://skillicons.dev/icons?i=react) ![Node.js](https://skillicons.dev/icons?i=nodejs) ![Electron](https://skillicons.dev/icons?i=electron) ![Tauri](https://skillicons.dev/icons?i=tauri) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css) |
 | **Utilities** | ![Git](https://skillicons.dev/icons?i=git) ![Docker](https://skillicons.dev/icons?i=docker) ![Kubernetes](https://skillicons.dev/icons?i=kubernetes) ![Supabase](https://skillicons.dev/icons?i=supabase) ![Figma](https://skillicons.dev/icons?i=figma) ![Vercel](https://skillicons.dev/icons?i=vercel) |
 

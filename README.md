@@ -117,10 +117,7 @@ A multiplayer browser game built for a game jam, with a client, a game server an
 
 <div align="center">
 
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=yusufdinc974&show_icons=true&theme=synthwave&hide_border=true&border_radius=0" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yusufdinc974&layout=compact&theme=synthwave&hide_border=true&border_radius=0" />
-
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=yusufdinc974&theme=synthwave&hide_border=true&border_radius=0" />
+<img src="assets/stats.svg" width="100%" alt="GitHub stats: public repos, stars, followers and top languages"/>
 
 </div>
 

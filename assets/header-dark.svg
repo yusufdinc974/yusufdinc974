@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" width="1000" height="190" role="img" aria-label="Yusuf Dinç, computer engineer">
+<title>Yusuf Dinç, computer engineer</title>
+<defs>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#e6edf3" stop-opacity="0"/><stop offset=".5" stop-color="#e6edf3" stop-opacity=".9"/><stop offset="1" stop-color="#e6edf3" stop-opacity="0"/></linearGradient>
+  <clipPath id="line"><rect x="380" y="146" width="240" height="2" rx="1"/></clipPath>
+</defs>
+<g font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
+  <text x="500" y="88" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#e6edf3">Yusuf Dinç
+    <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+  </text>
+  <text x="500" y="124" font-size="19" font-weight="400" letter-spacing="3" fill="#8b949e">COMPUTER ENGINEER
+    <animate attributeName="opacity" values="0;1" dur="1.8s" fill="freeze"/>
+  </text>
+</g>
+<rect x="380" y="146" width="240" height="2" rx="1" fill="url(#g)"/>
+<g clip-path="url(#line)">
+  <rect x="380" y="146" width="80" height="2" fill="url(#sweep)">
+    <animate attributeName="x" values="300;620" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+</svg>

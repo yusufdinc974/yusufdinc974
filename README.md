@@ -34,6 +34,17 @@ I'm a computer engineering M.Sc. student at Gebze Technical University, based in
 
 <img src="https://skillicons.dev/icons?i=py,c,cpp,java,ts,js,pytorch,fastapi,react,electron,tauri,docker,git&perline=13" alt="Python, C, C++, Java, TypeScript, JavaScript, PyTorch, FastAPI, React, Electron, Tauri, Docker, Git" />
 
+## Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yusufdinc974&theme=dark&bg_color=0d1117&border_color=21262d&hide_border=true">
+  <img src="https://streak-stats.demolab.com?user=yusufdinc974&theme=default&bg_color=ffffff&hide_border=true" alt="GitHub contribution streak" />
+</picture>
+
+</div>
+
 ## A few things about me
 
 - I speak Turkish, English, Japanese (JLPT N3) and a little Spanish, and I tend to learn your language before we have a conversation.

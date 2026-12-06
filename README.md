@@ -43,6 +43,13 @@ I'm a computer engineering M.Sc. student at Gebze Technical University, based in
   <img src="https://streak-stats.demolab.com?user=yusufdinc974&theme=default&bg_color=ffffff&hide_border=true" alt="GitHub contribution streak" />
 </picture>
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg">
+  <img src="assets/contrib-light.svg" width="100%" alt="GitHub contribution graph for the last year" />
+</picture>
+
 </div>
 
 ## A few things about me
